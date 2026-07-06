@@ -1,0 +1,70 @@
+{
+  "projectType": "saas",
+  "projectName": "Peak Life",
+  "projectDescription": "Peak Life is a web and mobile app that helps users track habits, set goals, and build a healthier, more intentional lifestyle.",
+  "theme": "almond",
+  "primaryColor": "#ef7025",
+  "lightColor": "#eec9bc",
+  "darkColor": "#4fa1ab",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "getting-started/creating-your-account",
+              "getting-started/downloading-the-app",
+              "getting-started/quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/goals",
+              "features/habits",
+              "features/progress-tracking",
+              "features/journal"
+            ]
+          },
+          {
+            "group": "Your Profile",
+            "pages": [
+              "profile/settings",
+              "profile/notifications",
+              "profile/privacy"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "community/challenges",
+              "community/friends",
+              "community/leaderboards"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting",
+              "help/contact-support"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Goal setting and milestone tracking",
+    "Daily habit builder and streak tracking",
+    "Progress analytics and insights",
+    "Personal journal with reflections",
+    "Community challenges and friend connections",
+    "Push notifications and reminders",
+    "Available on web, iOS, and Android"
+  ],
+  "publicApiSurface": []
+}
